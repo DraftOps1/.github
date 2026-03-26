@@ -1,0 +1,47 @@
+name: Docs task / ドキュメント作業
+description: ドキュメント更新を依頼する / Request a documentation update
+title: "[docs] "
+labels:
+  - docs
+  - needs-triage
+body:
+  - type: input
+    id: scope
+    attributes:
+      label: Scope / 対象
+      placeholder: どの文書を更新するか / Which document should be updated?
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why this matters / 目的と影響
+      placeholder: 参加者や利用者への影響 / Contributor or user impact
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority / 優先度
+      options:
+        - P1
+        - P2
+        - P3
+    validations:
+      required: true
+  - type: dropdown
+    id: size
+    attributes:
+      label: Size / 規模
+      options:
+        - XS
+        - S
+        - M
+    validations:
+      required: true
+  - type: checkboxes
+    id: newcomer
+    attributes:
+      label: New contributor fit / 新規参加向けか
+      options:
+        - label: good first issue 候補にできる / This can be a good first issue candidate

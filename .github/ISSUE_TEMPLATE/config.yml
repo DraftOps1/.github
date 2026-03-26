@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: OSS Playbook / 運用ハンドブック
+    url: https://github.com/DraftOps1/oss-playbook
+    about: 公開運用方針と参加フローを確認できます / Read the public operating handbook and contribution flow
+  - name: Security policy / セキュリティ報告手順
+    url: https://github.com/DraftOps1/.github/blob/main/SECURITY.md
+    about: 脆弱性は非公開で報告してください / Report vulnerabilities privately

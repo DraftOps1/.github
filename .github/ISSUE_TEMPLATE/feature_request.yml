@@ -1,0 +1,72 @@
+name: Feature request / 機能提案
+description: 実装可能な機能要求を起票する / Request an implementation-ready feature
+title: "[feature] "
+labels:
+  - feature
+  - needs-triage
+body:
+  - type: markdown
+    attributes:
+      value: |
+        まだ探索段階の話題なら、まず Discussion を使ってください。
+        If the topic is still exploratory, start in Discussions first.
+  - type: input
+    id: problem
+    attributes:
+      label: Problem statement / 解決したい課題
+      placeholder: どの課題を解決したいか / What problem should this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution / 提案内容
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered / 他案
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority / 優先度
+      options:
+        - P0
+        - P1
+        - P2
+        - P3
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area / エリア
+      options:
+        - infra
+        - backend
+        - frontend
+        - docs
+        - community
+        - automation
+    validations:
+      required: true
+  - type: dropdown
+    id: size
+    attributes:
+      label: Size / 規模
+      options:
+        - XS
+        - S
+        - M
+        - L
+        - XL
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria / 完了条件
+      placeholder: 完了条件を箇条書きで記入してください / List concrete done conditions
+    validations:
+      required: true

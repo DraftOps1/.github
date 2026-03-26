@@ -1,0 +1,53 @@
+name: Chore task / 運用作業
+description: 運用・保守タスクを起票する / Request an operational or maintenance task
+title: "[chore] "
+labels:
+  - chore
+  - needs-triage
+body:
+  - type: input
+    id: summary
+    attributes:
+      label: Summary / 概要
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context / 背景
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority / 優先度
+      options:
+        - P1
+        - P2
+        - P3
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area / エリア
+      options:
+        - infra
+        - backend
+        - frontend
+        - docs
+        - community
+        - automation
+    validations:
+      required: true
+  - type: dropdown
+    id: size
+    attributes:
+      label: Size / 規模
+      options:
+        - XS
+        - S
+        - M
+        - L
+    validations:
+      required: true

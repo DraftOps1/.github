@@ -1,0 +1,84 @@
+name: Bug report / 不具合報告
+description: 再現可能な不具合を報告する / Report a reproducible bug
+title: "[bug] "
+labels:
+  - bug
+  - needs-triage
+body:
+  - type: markdown
+    attributes:
+      value: |
+        再現手順が分かる形で記入してください。
+        English reports are welcome.
+  - type: input
+    id: summary
+    attributes:
+      label: Summary / 概要
+      placeholder: 何が壊れているか / What is broken?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / 再現手順
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior / 期待動作
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior / 実際の挙動
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority / 優先度
+      options:
+        - P0
+        - P1
+        - P2
+        - P3
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area / エリア
+      options:
+        - infra
+        - backend
+        - frontend
+        - docs
+        - community
+        - automation
+    validations:
+      required: true
+  - type: dropdown
+    id: size
+    attributes:
+      label: Size / 規模
+      options:
+        - XS
+        - S
+        - M
+        - L
+        - XL
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria / 完了条件
+      placeholder: 完了条件を箇条書きで記入してください / List concrete done conditions
+    validations:
+      required: true
